@@ -29,6 +29,18 @@
 
 ### R1. User Operations
 
-1. The App shall let the User create a Memory.
-1. The App shall let the User follow another User.
-1. The App shall let the User follow a Place.
+1. The App shall let the User create/edit/delete a Memory.
+1. The App shall let the User follow/unfollow another User.
+1. The App shall let the User follow/unfollow a Place.
+1. The App shall let the User do "I remember that too!" other Memories.
+
+### R2. User Features
+
+1. User should have a profile page.
+1. User should have a Timeline.
+
+### R3. Place Features
+
+1. Place should have a description page.
+1. Place should have a Timeline.
+1. Place should have location on the map.
