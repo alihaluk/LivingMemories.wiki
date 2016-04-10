@@ -29,7 +29,7 @@
 
 ### R1. User Operations
 
-1. The App shall let the User create/edit/delete a Memory.
+1. The App shall let the User create/edit/delete a Memory realted to a Place at a specific Time.
 1. The App shall let the User follow/unfollow another User.
 1. The App shall let the User follow/unfollow a Place.
 1. The App shall let the User say "I remember that too!" other Memories.
@@ -49,4 +49,5 @@
 ### R4. Memory Features
 
 1. Memory should have a description page.
+1. Memory should have attributes such as Place and Time.
 1. On Memory description page, Users should comment or say "I remember that too!".
