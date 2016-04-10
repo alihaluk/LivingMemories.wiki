@@ -32,15 +32,21 @@
 1. The App shall let the User create/edit/delete a Memory.
 1. The App shall let the User follow/unfollow another User.
 1. The App shall let the User follow/unfollow a Place.
-1. The App shall let the User do "I remember that too!" other Memories.
+1. The App shall let the User say "I remember that too!" other Memories.
+1. The App shall let the User comment on other Memories.
 
 ### R2. User Features
 
 1. User should have a profile page.
-1. User should have a Timeline.
+1. User should have a Memory Timeline.
 
 ### R3. Place Features
 
 1. Place should have a description page.
-1. Place should have a Timeline.
+1. Place should have a Memory Timeline.
 1. Place should have location on the map.
+
+### R4. Memory Features
+
+1. Memory should have a description page.
+1. On Memory description page, Users should comment or say "I remember that too!".
