@@ -1,8 +1,11 @@
 ## Actors
 
 **Memory Owner:** The User that uses the application.
+
 **Mind Palace:** Name of the application.
+
 **Master Mind:** MP Web Service REST API
+
 **Memory Provider:** MP Database System
 
 ## Diagrams
